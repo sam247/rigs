@@ -252,9 +252,9 @@ const serviceLocationPages: ServiceLocationPageConfig[] = [
     locationSlug: "hemel-hempstead",
     serviceSlug: "fuse-board-upgrades",
     title: "Fuse Board Upgrades Hemel Hempstead",
-    metaTitle: "Fuse Box Hemel Hempstead | Consumer Unit Upgrades | RIGS",
+    metaTitle: "Fuse Board Upgrades Hemel Hempstead | Consumer Units",
     metaDescription:
-      "Need a fuse box upgrade in Hemel Hempstead? RIGS replaces old fuse boards and consumer units for safer protection, clearer circuits and fewer nuisance trips — enquire for a clear quote.",
+      "Fuse board and consumer unit upgrades in Hemel Hempstead for safer protection, clearer circuits and modern household demand.",
     intro:
       "Need a fuse board upgrade in Hemel Hempstead? RIGS Electrical replaces outdated consumer units so kitchens, showers, home offices and outdoor circuits are better protected and easier to manage.",
     whyItMatters: [
