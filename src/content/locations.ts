@@ -1563,10 +1563,7 @@ export const LOCATION_PAGES: Record<string, LocationPageConfig> = {
     slug: "wigginton",
     name: "Wigginton",
     region: "Hertfordshire",
-    // Title leads with emergency intent: GSC 90d emergency electrician wigginton 31 impr / pos ~17.6 vs electrician wigginton 2 impr.
-    metaTitle: "Emergency Electrician Wigginton | Domestic NICEIC | RIGS",
-    metaDescription:
-      "Emergency and domestic electrician in Wigginton (HP23). Power loss, tripping boards and hot sockets made safe, then fixed. NICEIC registered, based in Tring.",
+    // 1 Dec 2026: emergency-led title/meta test (1a9b8a26, d56ac60) rolled back to the default title/meta: GSC impressions 69 -> 0 after the change.
     map: {
       bbox: [-0.68, 51.76, -0.61, 51.8],
       marker: { lat: 51.7828, lon: -0.6378 },
